@@ -2,7 +2,7 @@
 
 Professional HITL approval form displaying current date/time with an OK button for task completion
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/ludwigwilhelm/hitl-task-approval-form)
 
 ## Overview
 
@@ -153,7 +153,7 @@ The form can be customized by modifying `src/pages/HomePage.tsx`:
 
 ### Cloudflare Pages
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/ludwigwilhelm/hitl-task-approval-form)
 
 #### Manual Deployment
 
